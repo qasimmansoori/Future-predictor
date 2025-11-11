@@ -15,7 +15,7 @@ st.markdown(
         ">
         <h1 style="margin:0;font-weight:900;">🔮 Predict Your Tomorrow Today!</h1>
         <p style="font-size:18px;opacity:0.85;">
-            Using the most advanced Algorithms and quantum physics uncertainty principle.
+            Using the most advanced Algorithms and quantum physics uncertainty principle discovered by Qasim.
         </p>
     </div>
     """,
